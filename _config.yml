@@ -2,9 +2,9 @@ title: Cara Krupnikoff-Salkin # your name (or website title) here
 logo: "/images/profilepic.jpg?raw=true" # your photo (or logo) here
 description: > # your text below (remove <br> elements if you don't need line breaks)
   Data Analytics and Computational Social Science master's student at UMass Amherst
-  <br>
+  <br><br>
   Former Predoctoral Research Associate for Dr. Basima Tewfik at MIT Sloan School of Management
-  <br>
+  <br><br>
   Smith College undergrad majoring in Psychology and minoring in Applied Statistics
   
 remote_theme: pages-themes/minimal@v0.2.0

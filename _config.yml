@@ -1,11 +1,11 @@
-title: John Doe # your name (or website title) here
+title: Cara Krupnikoff-Salkin # your name (or website title) here
 logo: "/images/logo.png?raw=true" # your photo (or logo) here
 description: > # your text below (remove <br> elements if you don't need line breaks)
-  First description 
-  <br><br>
-  Second description 
-  <br><br>
-  <a href="https://www.linkedin.com/in/example/">View My LinkedIn Profile</a> 
+  Data Analytics and Computational Social Science master's student at UMass Amherst
+  <br>
+  Former Predoctoral Research Associate for Dr. Basima Tewfik at MIT Sloan School of Management
+  <br>
+  Smith College undergrad majoring in Psychology and minoring in Applied Statistics
   
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:
